@@ -1,7 +1,9 @@
 Uradjeno:
-Podela funkcija u fajlove
-Dodate figure i napravljeni nivoi
+
+1. Podela funkcija u fajlove
+2. Dodate figure i napravljeni nivoi
 
 Plan za sledecu nedelju:
-Postaviti kocku/kocke
-Postaviiti kod za igru
+
+1. Postaviti kocku/kocke
+2. Postaviiti kod za igru
