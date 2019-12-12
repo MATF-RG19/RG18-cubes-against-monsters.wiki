@@ -7,5 +7,5 @@ Uradjeno:
 
 Plan za sledecu nedelju:
 
-    1. Dodati animaciju
-    2. Dodati osvetljenje
+  1. Dodati animaciju
+  2. Dodati osvetljenje 
